@@ -2,11 +2,23 @@
 
 I make games. I'm studying Programming and Game Design at INN in Hamar, Norway, and I run my own little studio, [Sund Origin Studio](https://sundorigin.org). Mostly C++, raylib and Unreal Engine 5. I usually end up leading the projects I'm on. I plan the work and then write most of the code.
 
-🌐 [sundorigin.org](https://sundorigin.org) · 🎮 [itch.io](https://rillianz.itch.io) · ✉️ [Get in touch](https://sundorigin.org/contact.html)
+🌐 [sundorigin.org](https://sundorigin.org) · 🎮 [itch.io](https://sundoriginstudio.itch.io) · ✉️ [Get in touch](https://sundorigin.org/contact.html)
 
 ### Games
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sundorigin.org/play/codamundi3d"><img src="img/coda-mundi-3d.webp" alt="Coda Mundi 3D"></a><br>
+<b><a href="https://sundorigin.org/play/codamundi3d">Coda Mundi 3D</a></b><br>
+Wizard duels where you compose your own spells. Unreal Engine 5 and C++, an early prototype and my main project. <a href="https://sundorigin.org/play/codamundi3d">Download it</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sundorigin.org/projects/big-o-pizzeria"><img src="img/big-o-pizzeria.webp" alt="Big O Pizzeria"></a><br>
+<b><a href="https://sundorigin.org/projects/big-o-pizzeria">Big O Pizzeria</a></b><br>
+A pizzeria game that teaches sorting and search algorithms. School team project. <a href="https://sundorigin.org/play/pizzeria">Play the proof of concept</a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://sundorigin.org/projects/metal-gears.html"><img src="img/metal-gears.jpg" alt="Metal Gears"></a><br>
